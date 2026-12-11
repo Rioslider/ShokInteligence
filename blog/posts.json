@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "trouver-des-chantiers-sans-bouche-a-oreille",
+    "title": "Trouver des chantiers de rénovation sans dépendre du bouche-à-oreille",
+    "description": "Cinq étapes concrètes pour qu'une entreprise de rénovation construise une deuxième source de chantiers : chiffres, publicité, appel, relances et mesure.",
+    "excerpt": "Le bouche-à-oreille a construit votre entreprise. Voici comment mettre en place une deuxième source de chantiers, sans perdre ce qui fait votre force.",
+    "date": "2026-12-11",
+    "minutes": 4,
+    "image": "assets/img/maison.jpg",
+    "imageAlt": "Maison individuelle sous un ciel bleu"
+  },
+  {
+    "slug": "achat-de-leads-renovation-cout-reel",
+    "title": "Achat de leads en rénovation : ce que ça coûte vraiment",
+    "description": "Pourquoi l'achat de leads déçoit souvent les entreprises de rénovation, et les cinq points à vérifier avant de payer un contact.",
+    "excerpt": "Un lead à 30 € paraît raisonnable. Ce qui compte, c'est le coût d'un chantier signé. Les trois problèmes qui reviennent, et quoi vérifier.",
+    "date": "2026-12-10",
+    "minutes": 4,
+    "image": "assets/img/platre.jpg",
+    "imageAlt": "Artisan qui enduit un mur à la taloche"
+  },
+  {
+    "slug": "calculer-son-point-mort-publicite-artisan",
+    "title": "Calculer son point mort avant de lancer de la publicité",
+    "description": "La formule simple pour savoir combien de chantiers signer avant qu'un investissement publicitaire soit remboursé, avec un exemple chiffré.",
+    "excerpt": "« C'est trop cher ? » La bonne question : combien de chantiers faut-il signer pour être remboursé. La formule, un exemple et les pièges.",
+    "date": "2026-12-09",
+    "minutes": 3,
+    "image": "assets/img/plans-chantier.jpg",
+    "imageAlt": "Plans de chantier consultés sur site"
+  }
+]

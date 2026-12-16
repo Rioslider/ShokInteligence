@@ -7,7 +7,8 @@
     "date": "2026-12-11",
     "minutes": 4,
     "image": "assets/img/maison.jpg",
-    "imageAlt": "Maison individuelle sous un ciel bleu"
+    "imageAlt": "Maison individuelle moderne avec piscine, sous un ciel bleu",
+    "modified": "2026-12-16"
   },
   {
     "slug": "achat-de-leads-renovation-cout-reel",
@@ -17,7 +18,8 @@
     "date": "2026-12-10",
     "minutes": 4,
     "image": "assets/img/platre.jpg",
-    "imageAlt": "Artisan qui enduit un mur à la taloche"
+    "imageAlt": "Ouvrier qui lisse un mur enduit à la taloche",
+    "modified": "2026-12-16"
   },
   {
     "slug": "calculer-son-point-mort-publicite-artisan",
@@ -27,6 +29,7 @@
     "date": "2026-12-09",
     "minutes": 3,
     "image": "assets/img/plans-chantier.jpg",
-    "imageAlt": "Plans de chantier consultés sur site"
+    "imageAlt": "Artisan qui consulte des plans de chantier dans une pièce en travaux",
+    "modified": "2026-12-16"
   }
 ]

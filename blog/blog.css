@@ -40,3 +40,16 @@ h1{font-family:var(--f-display);font-weight:600;font-size:clamp(2.1rem,5.2vw,3.6
 .cta .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
 .cta .btn.ghost{background:transparent;color:var(--paper);border-color:rgba(246,243,238,.4)}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;max-width:760px;margin:0 auto;padding:30px clamp(18px,4vw,24px) 50px;font-size:13.5px;color:var(--ink-mute)}
+
+.meta a{text-decoration:underline;text-underline-offset:3px}
+.author{display:flex;gap:16px;align-items:flex-start;margin:44px 0 0;padding:22px 24px;border:1px solid var(--line);border-radius:20px;background:var(--white)}
+.author .av{flex:none;width:44px;height:44px;border-radius:10px;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-family:var(--f-display);font-weight:700}
+.author .k,.related .k{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-mute);margin:0}
+.author .n{font-family:var(--f-display);font-weight:600;font-size:1.15rem;letter-spacing:-.03em;margin:4px 0 6px}
+.author p{margin:0 0 6px;font-size:15px;line-height:1.55;color:var(--ink-soft)}
+.author a,.related a{color:var(--violet)}
+.related{margin:28px 0 0;padding:22px 24px;border-radius:20px;background:var(--violet-wash)}
+.related ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:12px}
+.related li a{font-family:var(--f-display);font-weight:600;font-size:1.05rem;letter-spacing:-.025em;line-height:1.25;display:block}
+.related li span{font-size:13px;color:var(--ink-mute)}
+@media(max-width:560px){.author{flex-direction:column}}
